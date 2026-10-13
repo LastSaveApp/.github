@@ -29,7 +29,7 @@ be contributed.
 ### 📣 Follow along
 
 [X](https://x.com/lastsaveapp) ·
-[Bluesky](https://bsky.app/profile/lastsaveapp.bsky.social) ·
+[Bluesky](https://bsky.app/profile/lastsave.app) ·
 [Instagram](https://www.instagram.com/lastsave.app) ·
 [Threads](https://www.threads.com/@lastsave.app) ·
 [YouTube](https://www.youtube.com/@LastSave-App) ·
