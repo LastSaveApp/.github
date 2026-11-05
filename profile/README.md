@@ -20,7 +20,7 @@ be contributed.
 
 ### 🤝 Get involved
 
-- 🎮 **Play it** — [download LastSave](https://lastsave.app/download?ref=github-org) and tell us what you think
+- 🎮 **Play it** — [download LastSave](https://lastsave.app/download?ref=github-org) or get it on the [Microsoft Store](https://apps.microsoft.com/detail/XP8CNC2FSP3T93?cid=github-org), and tell us what you think
 - 💬 **Talk to us** — the [Discord](https://discord.gg/cgTuQXwvA4) is where most of it happens
 - 🐞 **Report a bug or share an idea** — [open an issue](https://github.com/LastSaveApp/lastsave/issues/new/choose) or start a [discussion](https://github.com/LastSaveApp/lastsave/discussions)
 - ⭐ **Star [the repo](https://github.com/LastSaveApp/lastsave)** — it helps other players find it
