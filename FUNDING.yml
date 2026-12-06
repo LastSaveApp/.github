@@ -1,5 +1,7 @@
 # The "Sponsor" button on every public LastSaveApp repository that has no FUNDING.yml of its own.
-# One place to tip, so support is never split: Buy Me a Coffee works for supporters everywhere,
-# Colombia included (PayPal-based Ko-fi does not take Colombia-to-Colombia payments).
+# Patreon for the monthly membership (it pays out to Colombia and hands out Discord's Supporter
+# role), Buy Me a Coffee for a one-time tip. Never Ko-fi: it is PayPal-based, and PayPal does not
+# take Colombia-to-Colombia payments.
 github: [LastSaveApp]
+patreon: lastsaveapp
 buy_me_a_coffee: lastsaveapp
